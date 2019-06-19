@@ -1,3 +1,7 @@
+
+**Xamarin Forms Android – using ExoPlayer in your app**  
+https://www.pshul.com/2018/02/09/xamarin-forms-android-using-exoplayer-in-your-app/  
+  
 **Developer android MediaPlayer**  
 [MediaPlayer](https://developer.android.com/reference/android/media/MediaPlayer.html)
 
